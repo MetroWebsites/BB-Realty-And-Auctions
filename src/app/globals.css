@@ -1,0 +1,303 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #c8a84b;
+  --gold-light: #e8c96a;
+  --gold-dark: #9a7a28;
+  --black: #0a0a0a;
+  --black-light: #1a1a1a;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Gold text utility */
+.text-gold {
+  color: var(--gold);
+}
+
+.text-gold-light {
+  color: var(--gold-light);
+}
+
+/* Gold gradient text */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #c8a84b 0%, #e8c96a 50%, #c8a84b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Section title style */
+.section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.section-title span {
+  background: linear-gradient(135deg, #c8a84b 0%, #e8c96a 50%, #c8a84b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gold divider */
+.gold-divider {
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(135deg, #c8a84b 0%, #e8c96a 100%);
+  margin: 1rem auto;
+  border-radius: 2px;
+}
+
+/* Button styles */
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #c8a84b 0%, #e8c96a 50%, #c8a84b 100%);
+  color: #0a0a0a;
+  font-weight: 700;
+  padding: 0.875rem 2rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 0.025em;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(200, 168, 75, 0.5);
+  background: linear-gradient(135deg, #e8c96a 0%, #c8a84b 50%, #e8c96a 100%);
+  color: #0a0a0a;
+}
+
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: #c8a84b;
+  font-weight: 700;
+  padding: 0.875rem 2rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 0.025em;
+  transition: all 0.3s ease;
+  border: 2px solid #c8a84b;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.btn-outline-gold:hover {
+  background: linear-gradient(135deg, #c8a84b 0%, #e8c96a 50%, #c8a84b 100%);
+  color: #0a0a0a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(200, 168, 75, 0.4);
+}
+
+/* Card style */
+.card-dark {
+  background: #111111;
+  border: 1px solid rgba(200, 168, 75, 0.15);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.card-dark:hover {
+  border-color: rgba(200, 168, 75, 0.4);
+  box-shadow: 0 8px 30px rgba(200, 168, 75, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Gold border accent */
+.gold-border-left {
+  border-left: 4px solid var(--gold);
+}
+
+/* Form styles */
+input, textarea, select {
+  background: #1a1a1a !important;
+  border: 1px solid rgba(200, 168, 75, 0.3) !important;
+  color: #ffffff !important;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #c8a84b !important;
+  box-shadow: 0 0 0 3px rgba(200, 168, 75, 0.1);
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c8a84b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e8c96a;
+}
+
+/* Custom list styling */
+.gold-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 0.5rem;
+}
+
+.gold-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #c8a84b;
+  font-weight: 700;
+}
+
+/* Section padding */
+.section-padding {
+  padding: 5rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 6rem 2rem;
+  }
+}
+
+/* Hero gradient overlay */
+.hero-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.5) 40%,
+    rgba(0, 0, 0, 0.7) 100%
+  );
+}
+
+/* Page banner */
+.page-banner {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  border-bottom: 2px solid rgba(200, 168, 75, 0.3);
+  padding: 4rem 1.5rem 3rem;
+}
+
+/* Steps styling */
+.step-number {
+  width: 3rem;
+  height: 3rem;
+  background: linear-gradient(135deg, #c8a84b 0%, #e8c96a 100%);
+  color: #0a0a0a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+/* Prose for article pages */
+.article-prose h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #e8c96a;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem;
+}
+
+.article-prose h3 {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.article-prose p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.article-prose ul {
+  margin: 1rem 0 1rem 1.5rem;
+  list-style: disc;
+}
+
+.article-prose ul li {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  margin-bottom: 0.4rem;
+}
+
+.article-prose strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.article-prose hr {
+  border: none;
+  border-top: 1px solid rgba(200, 168, 75, 0.2);
+  margin: 2rem 0;
+}
+
+/* Checklist items */
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.check-icon {
+  width: 20px;
+  height: 20px;
+  background: rgba(200, 168, 75, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
